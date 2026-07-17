@@ -1,6 +1,6 @@
 # Hi, I'm Ekjot Singh 👋
 
-### AI Enthusiast | Open Source Contributor | Future Builder
+### AI and ML Engineer | Open Source Contributor | Future Builder
 
 I'm a B.Tech Artificial Intelligence student at **Thapar Institute of Engineering & Technology** with a strong interest in **Artificial Intelligence, Large Language Models (LLMs), Machine Learning, NLP, Computer Vision, and Intelligent Systems**.
 
