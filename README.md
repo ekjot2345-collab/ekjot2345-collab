@@ -17,7 +17,7 @@
 ### 🚀 About Me
 - 🎓 **B.Tech in Artificial Intelligence & ML** at Thapar Institute of Engineering & Technology (2025–2029)
 - 🌍 **Open Source Contributor** at GirlScript Summer of Code (GSSoC)
-- 🔐 **Core Member** of **OWASP TIET** & **Society of Intelligent Systems**
+- 🔐 **Core Member** of **OWASP TIET** 
 - ⚡ Building **Agentic AI**, **LLM fine-tuning pipelines**, **computer vision systems**, and **autonomous security tools**
 - 💬 Open to hackathon collaborations, open-source AI/ML projects, and interesting engineering problems
 
