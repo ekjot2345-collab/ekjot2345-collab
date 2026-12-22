@@ -1,6 +1,7 @@
 <!-- Animated Top Banner -->
+<!-- Animated Top Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,50:4facfe,100:a855f7&height=200&section=header&text=EKJOT%20SINGH&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%7C%20Open%20Source%20Contributor%20%7C%20AI%20Security&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,50:4facfe,100:a855f7&height=200&section=header&text=EKJOT%20SINGH&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20and%20ML%20Engineer%20%7C%20Open%20Source%20Contributor%20%7C%20AI%20Security&descAlignY=58&descSize=18" width="100%" />
 </p>
 
 <!-- Animated Typing SVG -->
